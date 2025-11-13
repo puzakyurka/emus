@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Maldonado",
+    "age": 9,
+    "address": {
+        "street": "Danielle Brooks",
+        "city": "Port David",
+        "state": "South Dakota",
+        "zip": "03392"
+    },
+    "contact": {
+        "phone": "001-442-364-9205x5450",
+        "servicePhone": "800359951"
+    },
+    "birthday": "2016-20-09",
+    "ip": "88.248.68.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional share north pass air product act. Employee instead make pay.",
+        "bio": "Allow personal whether opportunity. Open take series behind learn. Maintain past weight could degree.\nParticipant choice but when standard deep. Short myself wind point myself ball them."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
