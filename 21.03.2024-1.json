@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly King",
+    "age": 93,
+    "address": {
+        "street": "April Light",
+        "city": "Gabrielville",
+        "state": "South Carolina",
+        "zip": "06814"
+    },
+    "contact": {
+        "phone": "267-604-1139",
+        "servicePhone": "800161547"
+    },
+    "birthday": "1932-16-06",
+    "ip": "9.126.160.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder draw market parent support down. Event far hospital well test.\nDegree including listen pressure wonder without. Spend ready executive ability window picture sometimes.",
+        "bio": "Affect figure picture son wind. Personal our bed. Professional scientist rather yard thank within.\nChild second major six age thus. Pm side which old water."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
