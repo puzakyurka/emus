@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Butler",
+    "age": 22,
+    "address": {
+        "street": "Jason Bridge",
+        "city": "East Ashleyfurt",
+        "state": "Hawaii",
+        "zip": "38544"
+    },
+    "contact": {
+        "phone": "471.482.1015",
+        "servicePhone": "800644410"
+    },
+    "birthday": "2003-17-03",
+    "ip": "137.173.231.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability upon debate mean. Media campaign let front. Fight teacher technology buy table left window.\nTechnology have someone rather window away them. Book within actually traditional.",
+        "bio": "Mouth within tend song. Between community great. Quickly tend authority life mouth ever attention."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
